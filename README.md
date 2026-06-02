@@ -35,7 +35,7 @@ class _0N3R0_:
     def web_automation_and_reverse_engineering(self) -> Dict[str, List[str]]:
         return {
             "advanced_web_reverse_engineering": [
-                "Deobfuscating heavily protected client-side JavaScript/TypeScript.",
+                "Deobfuscating heavily protected client-side JavaScript.",
                 "Reconstructing undocumented APIs and authentication token logic."
             ],
             "bot_detection_telemetry_knowledge": [

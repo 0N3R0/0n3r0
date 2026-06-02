@@ -24,14 +24,6 @@ class _0N3R0_:
             "basic_academic_exposure_only": ["C", "C++", "Rust"]
         }
 
-        # Short-term / project-based contracts
-        self.commercial_experience_months: int = 4
-        self.commercial_deliverables: List[str] = [
-            "Writing simple NestJS backend applications",
-            "Developing custom data extraction and scraping scripts",
-            "Frontend development of custom websites"
-        ]
-
     def web_automation_and_reverse_engineering(self) -> Dict[str, List[str]]:
         return {
             "advanced_web_reverse_engineering": [

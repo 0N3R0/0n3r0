@@ -10,7 +10,7 @@ class _0N3R0_:
     def __init__(self):
         self.name: str = "Dawid"
         self.age: int = 20
-        self.location: str = "Poland (CET/CEST)"
+        self.location: str = "Poland (CEST)"
         self.total_programming_experience_years: int = 4
 
         self.spoken_languages: Dict[str, str] = {

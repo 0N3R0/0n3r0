@@ -1,3 +1,4 @@
+```python
 from typing import Dict, List
 
 class _0N3R0_:
@@ -88,3 +89,4 @@ class _0N3R0_:
 
     def contact(self) -> str:
         return "https://linkedin.com/in/dawid-gawliczek"
+```
